@@ -1,0 +1,5 @@
+bot-state.json
+bot-state.tmp
+*.log
+__pycache__/
+output/
