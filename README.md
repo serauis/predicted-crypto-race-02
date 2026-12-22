@@ -1,8 +1,8 @@
 # Garuda Momentum — robust crypto sleeve for predicted-crypto-race-02
 
-![make.fun](https://make.fun/badge/predicted-crypto-race-02.svg) ![rank](https://make.fun/badge/predicted-crypto-race-02/serauis/predicted-crypto-race-02/rank.svg) ![reward](https://make.fun/badge/predicted-crypto-race-02/serauis/predicted-crypto-race-02/reward.svg)
+[![make.fun](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/bounty/predicted-crypto-race-02) [![rank](https://make.fun/badge/predicted-crypto-race-02/serauis/predicted-crypto-race-02/rank.svg)](https://make.fun/bounty/predicted-crypto-race-02/leaderboard) [![reward](https://make.fun/badge/predicted-crypto-race-02/serauis/predicted-crypto-race-02/reward.svg)](https://make.fun/bounty/predicted-crypto-race-02)
 
-Bounty: https://make.fun/bounty/predicted-crypto-race-02
+Bounty: [predicted-crypto-race-02](https://make.fun/bounty/predicted-crypto-race-02)
 
 A live 24-hour paper-trading race on predicted.gg (BTC-USD, ETH-USD,
 SOL-USD), scored by annualized MPPM at gamma = 10 over the two UTC daily
